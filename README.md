@@ -27,6 +27,7 @@ Launching is the hardest part of being a solo developer. This list collects dire
 - [BetaList](https://betalist.com) - Early-stage startups for early adopters.
 - [AlternativeTo](https://alternativeto.net) - Crowdsourced software alternatives.
 - [Indie Hackers Products](https://www.indiehackers.com/products) - Product pages for bootstrapped founders.
+- [ListYour.app](https://listyour.app/directories) - Verified-revenue leaderboard, acquisition marketplace, and launch directory for indie apps (iOS, Android, macOS, Web, Desktop). Free listing tier available.
 
 ## Game-Specific Platforms
 - [itch.io](https://itch.io) - Open marketplace for indie games, jams and devlogs.
