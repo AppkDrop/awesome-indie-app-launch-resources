@@ -50,8 +50,8 @@ Launching is the hardest part of being a solo developer. This list collects dire
 - [Shields.io](https://shields.io) - Badges for READMEs and landing pages.
 
 ## Launch Guides & Playbooks
-- [How to Promote Your App for Free in 2026 (Without Paid Ads or 60-Day Queues)](https://dev.to/appkdrop/how-to-promote-your-app-for-free-in-2026-without-paid-ads-or-60-day-queues-og9) - A step-by-step zero-budget playbook for promoting Google Play, App Store, Chrome Web Store, Microsoft Store, Steam, Epic Games, and Xbox releases.
-- [Free App & Game Marketing Channels That Actually Bring Real Users in 2026](https://dev.to/appkdrop/free-app-game-marketing-channels-that-actually-bring-real-users-in-2026-1cmh) - Where free app & game promotion actually brings real humans in 2026 — comparing organic communities, directories, short video, and 1.
+- [Free App & Game Marketing Channels That Actually Bring Real Users in 2026](https://dev.to/appkdrop/free-app-game-marketing-channels-that-actually-bring-real-users-in-2026-1cmh) - Where free app & game promotion actually brings real humans in 2026 — comparing organic communities, directories, short video, and 10-language SEO showcases.
+- [How to Promote Your App for Free in 2026 (Without Paid Ads or 60-Day Queues)](https://dev.to/appkdrop/how-to-promote-your-app-for-free-in-2026-without-paid-ads-or-60-day-queues-og9) - A step-by-step zero-budget playbook for promoting Google Play, App Store, Chrome Web Store, Microsoft Store, Steam, Epic Games, Xbox, and itch.io releases.
 
 ## Contributing
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
