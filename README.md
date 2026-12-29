@@ -42,6 +42,7 @@ Launching is the hardest part of being a solo developer. This list collects dire
 
 ## ASO, SEO & Localization
 - [Google Search Console](https://search.google.com/search-console) - Monitor indexing and search traffic.
+- [SteamPageAudit](https://steampageaudit.com) - Free Steam store page audit with score and top issue, no signup; optional $29 one-time decision report and $149 human review.
 - [Yandex Webmaster](https://webmaster.yandex.com) - Indexing tools for Yandex search.
 - [AppkDrop Guides](https://appkdrop.com/en/guides) - Free guides on multi-store ASO and 10-language launch SEO.
 
