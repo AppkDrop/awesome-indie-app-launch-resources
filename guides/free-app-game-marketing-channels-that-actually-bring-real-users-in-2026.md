@@ -1,6 +1,6 @@
 # Free App & Game Marketing Channels That Actually Bring Real Users in 2026
 
-> Where free app & game promotion actually brings real humans in 2026 — comparing organic communities, directories, short video, and 1.
+> Where free app & game promotion actually brings real humans in 2026 — comparing organic communities, directories, short video, and 10-language SEO showcases.
 
 _Originally published at [Free App & Game Marketing Channels That Actually Bring Real Users in 2026](https://dev.to/appkdrop/free-app-game-marketing-channels-that-actually-bring-real-users-in-2026-1cmh)_
 
@@ -23,7 +23,7 @@ Explore the full channel breakdown: [Free App & Game Marketing Channels (2026)](
 
 ## Resources & Official Store Docs
 
-- [AppkDrop.com (Free Showcase)](https://appkdrop.com/en/promote) - Free 10-language showcase for Play, App Store, Steam, Epic, Chrome, Microsoft, and Xbox launches.
+- [AppkDrop.com (Free Showcase)](https://appkdrop.com/en/promote) - Free 10-language showcase for Google Play, App Store, Steam, Epic, Chrome, Microsoft, Xbox, and itch.io launches.
 - [AppkDrop Guides Hub](https://appkdrop.com/en/guides) - Practical store publishing, ASO, and indie launch checklists.
 - [Google Play Console Help](https://support.google.com/googleplay/android-developer/)
 - [Apple Developer Documentation](https://developer.apple.com/documentation/)
