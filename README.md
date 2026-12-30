@@ -26,6 +26,7 @@ Launching is the hardest part of being a solo developer. This list collects dire
 - [SaaSHub](https://www.saashub.com) - Software alternatives and reviews directory.
 - [BetaList](https://betalist.com) - Early-stage startups for early adopters.
 - [AlternativeTo](https://alternativeto.net) - Crowdsourced software alternatives.
+- [Altworthy](https://altworthy.com/submit) - Free listings for independent apps that people can switch to from Big Tech products.
 - [Indie Hackers Products](https://www.indiehackers.com/products) - Product pages for bootstrapped founders.
 
 ## Game-Specific Platforms
