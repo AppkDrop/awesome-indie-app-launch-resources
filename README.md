@@ -24,6 +24,7 @@ Launching is the hardest part of being a solo developer. This list collects dire
 
 ## Software & Startup Directories
 - [SaaSHub](https://www.saashub.com) - Software alternatives and reviews directory.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [BetaList](https://betalist.com) - Early-stage startups for early adopters.
 - [AlternativeTo](https://alternativeto.net) - Crowdsourced software alternatives.
 - [Indie Hackers Products](https://www.indiehackers.com/products) - Product pages for bootstrapped founders.
